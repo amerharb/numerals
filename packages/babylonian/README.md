@@ -38,7 +38,7 @@ console.log(convert(72)); // 𒁹 𒌋𒁹𒁹
   (e.g. Noto Sans Cuneiform).
 
 ## Demo
-Try it: [numerals.amerharb.com](https://numerals.amerharb.com)
+Try it: [khat.info/numerals](https://khat.info/numerals)
 
 ## Other Numerals packages
 - [@numerals/eastern-arabic](https://www.npmjs.com/package/@numerals/eastern-arabic)

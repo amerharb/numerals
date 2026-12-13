@@ -11,10 +11,9 @@
 		"packages/hanifi-rohingya",
 		"packages/kaktovik",
 		"packages/babylonian",
-		"packages/numerals-client",
-		"packages/numerals-web"
+		"packages/numerals-client"
 	],
-	"version": "0.9.0",
+	"version": "0.10.0",
 	"author": "Amer Harb",
 	"license": "ISC",
 	"scripts": {
@@ -26,7 +25,6 @@
 		"start": "npm run start --workspaces --if-present"
 	},
 	"devDependencies": {
-		"@next/eslint-plugin-next": "^16.2.9",
 		"@types/node": "^20.11.2",
 		"@typescript-eslint/eslint-plugin": "^8.62.0",
 		"@typescript-eslint/parser": "^8.62.0",
@@ -39,8 +37,6 @@
 		"typescript": "^5.3.3"
 	},
 	"overrides": {
-		"postcss": "^8.5.22",
-		"sharp": "^0.35.3",
 		"brace-expansion": "^5.0.8"
 	},
 	"engines": {

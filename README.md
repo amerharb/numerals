@@ -2,6 +2,9 @@
 
 This is a monorepo for the Numerals project.
 
+Try it on [khat.info/numerals](https://khat.info/numerals). The web converter lived here
+as the numerals-web package up to 0.9.1, and moved to khat.info in November 2026.
+
 ## Packages
 ### eastern-arabic ٠١٢٣٤٥٦٧٨٩
 [README](https://github.com/amerharb/numerals/blob/main/packages/eastern-arabic/README.md)
@@ -32,6 +35,3 @@ This is a monorepo for the Numerals project.
 
 ### numerals-client
 Example of a client for npm package
-
-### numerals-web
-[README](https://github.com/amerharb/numerals/blob/main/packages/numerals-web/README.md)
