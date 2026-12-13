@@ -1,6 +1,17 @@
 # Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.10.0]  2026-12-13
+### Changed
+- The packages' READMEs link their demo to [khat.info/numerals](https://khat.info/numerals);
+  npm shows the new link from each package's next publish
+
+### Removed
+- numerals-web package: the converter moved to [khat.info/numerals](https://khat.info/numerals),
+  with the same `?input=` parameter, so this repo holds no React or Next.js any more
+- `@next/eslint-plugin-next`, the `.next` ignore entries, and the `postcss` and `sharp`
+  overrides, which only Next.js needed
+
 ## [0.9.0]  2026-07-24
 ### Changed
 - Change package manager from yarn to npm

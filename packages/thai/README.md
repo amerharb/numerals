@@ -23,7 +23,7 @@ console.log(convert(123.45)); // ๑๒๓.๔๕
 ```
 
 ## Demo
-Try it: [numerals.amerharb.com](https://numerals.amerharb.com)
+Try it: [khat.info/numerals](https://khat.info/numerals)
 
 ## Other Numerals packages
 - [@numerals/eastern-arabic](https://www.npmjs.com/package/@numerals/eastern-arabic)
