@@ -11,9 +11,10 @@
 		"packages/hanifi-rohingya",
 		"packages/kaktovik",
 		"packages/babylonian",
+		"packages/palmyrene",
 		"packages/numerals-client"
 	],
-	"version": "0.10.0",
+	"version": "0.11.0",
 	"author": "Amer Harb",
 	"license": "ISC",
 	"scripts": {

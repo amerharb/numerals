@@ -33,5 +33,8 @@ as the numerals-web package up to 0.9.1, and moved to khat.info in November 2026
 ### babylonian 𒁹 𒌋 𒌋𒁹
 [README](https://github.com/amerharb/numerals/blob/main/packages/babylonian/README.md)
 
+### palmyrene 𐡹 𐡺 𐡻 𐡼 𐡽 𐡾 𐡿
+[README](https://github.com/amerharb/numerals/blob/main/packages/palmyrene/README.md)
+
 ### numerals-client
 Example of a client for npm package

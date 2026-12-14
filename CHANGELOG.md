@@ -1,6 +1,10 @@
 # Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.11.0]  2026-12-14
+### Added
+- Add Palmyrene numeral package
+
 ## [0.10.0]  2026-12-13
 ### Changed
 - The packages' READMEs link their demo to [khat.info/numerals](https://khat.info/numerals);
