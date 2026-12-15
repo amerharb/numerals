@@ -6,6 +6,8 @@ import { convert as ag } from '@numerals/aegean'
 import { convert as th } from '@numerals/thai'
 import { convert as hr } from '@numerals/hanifi-rohingya'
 import { convert as ka } from '@numerals/kaktovik'
+import { convert as ba } from '@numerals/babylonian'
+import { convert as pm } from '@numerals/palmyrene'
 
 log('@numerals/eastern-arabic')
 log(calmConvert(ar, 123))
@@ -54,6 +56,18 @@ log(calmConvert(ka, 123))
 log(calmConvert(ka, 123.456))
 log(calmConvert(ka, -1))
 log(calmConvert(ka, NaN))
+
+log('@numerals/babylonian')
+log(calmConvert(ba, 123))
+log(calmConvert(ba, 123.456))
+log(calmConvert(ba, -1))
+log(calmConvert(ba, NaN))
+
+log('@numerals/palmyrene')
+log(calmConvert(pm, 123))
+log(calmConvert(pm, 123.456))
+log(calmConvert(pm, -1))
+log(calmConvert(pm, NaN))
 log('Done')
 
 function calmConvert(convert:(n:number) => string, source: number): string {
