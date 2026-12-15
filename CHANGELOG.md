@@ -1,6 +1,13 @@
 # Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.12.0]  2026-12-15
+### Changed
+- numerals-client uses `@numerals/babylonian` and `@numerals/palmyrene` 0.0.1 from npm,
+  with an example of each; its version follows the root's, 0.12.0
+- The palmyrene workspace version is masked as `0.0.1-masked`, as the other published packages are,
+  so the client installs the published package instead of linking the workspace
+
 ## [0.11.0]  2026-12-14
 ### Added
 - Add Palmyrene numeral package
